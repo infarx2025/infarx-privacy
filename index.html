@@ -1,103 +1,253 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Política de Privacidad - Infarx</title>
     <style>
-        body { 
-            font-family: Arial, sans-serif; 
-            max-width: 800px; 
-            margin: 0 auto; 
-            padding: 20px; 
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
             color: #333;
+            max-width: 800px;
+            margin: 0 auto;
         }
-        h1 { color: #1A1442; }
-        h2 { color: #3C1E73; margin-top: 30px; }
-        .section { margin-bottom: 25px; }
-        .date { color: #666; font-style: italic; }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #1A1442;
+            border-bottom: 3px solid #1A1442;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        h2 {
+            color: #3C1E73;
+            margin-top: 25px;
+        }
+        p {
+            margin: 10px 0;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin: 5px 0;
+        }
+        .section {
+            margin-bottom: 25px;
+            padding-bottom: 25px;
+            border-bottom: 1px solid #eee;
+        }
+        .last-updated {
+            color: #666;
+            font-style: italic;
+            margin-top: 30px;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+            text-align: center;
+        }
+        .highlight {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-left: 4px solid #1A1442;
+            margin: 15px 0;
+        }
+        .important-note {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+            .container {
+                padding: 20px;
+            }
+        }
     </style>
 </head>
 <body>
-    <h1>Política de Privacidad – Infarx</h1>
-    <p class="date"><strong>Fecha de entrada en vigencia:</strong> 27 de noviembre de 2025</p>
-    
-    <div class="section">
-        <h2>1. Introducción</h2>
-        <p>Esta Política de Privacidad explica cómo se maneja la información dentro de esta aplicación. Al utilizar la app, aceptas las prácticas descritas en esta política.</p>
-    </div>
+    <div class="container">
+        <h1>POLÍTICA DE PRIVACIDAD - INFARX</h1>
+        
+        <p><strong>Fecha de entrada en vigencia:</strong> 15 de diciembre de 2025</p>
+        
+        <div class="important-note">
+            <p><strong>📱 Información importante:</strong> Infarx NO recopila, almacena ni procesa datos personales. Esta política explica exactamente cómo funciona la aplicación en términos de privacidad.</p>
+        </div>
 
-    <div class="section">
-        <h2>2. Información que recopilamos</h2>
-        <p>La aplicación no recopila, almacena ni solicita datos personales del usuario. No pedimos nombre, correo electrónico, número de teléfono ni ningún tipo de información personal identificable.</p>
-    </div>
+        <div class="section">
+            <h2>1. INTRODUCCIÓN</h2>
+            <p>Esta Política de Privacidad explica cómo Infarx maneja la información.</p>
+            <p>Al utilizar la aplicación, aceptas las prácticas descritas en esta política.</p>
+        </div>
 
-    <div class="section">
-        <h2>3. Información almacenada en el dispositivo</h2>
-        <p>Toda la información generada dentro de la app se guarda exclusivamente en tu dispositivo, incluyendo:</p>
-        <ul>
-            <li>Rifas creadas o editadas</li>
-            <li>Notas personales</li>
-            <li>Configuraciones internas</li>
-            <li>Imágenes generadas o descargadas por el usuario</li>
-        </ul>
-        <p>Esta información se almacena localmente (caché o base de datos interna). No se envía ni se comparte con servidores externos propios.</p>
-    </div>
+        <div class="section">
+            <h2>2. INFORMACIÓN QUE NO RECOPILAMOS</h2>
+            <div class="highlight">
+                <p><strong>Infarx NO recopila, almacena ni solicita datos personales del usuario.</strong></p>
+                <p>No pedimos ni procesamos:</p>
+                <ul>
+                    <li>Nombre, correo electrónico, número de teléfono</li>
+                    <li>Ubicación GPS o datos de localización</li>
+                    <li>Información de contactos o agenda</li>
+                    <li>Datos biométricos o de identificación</li>
+                    <li>Información financiera o de pago</li>
+                    <li>Cualquier dato personal identificable</li>
+                </ul>
+            </div>
+        </div>
 
-    <div class="section">
-        <h2>4. Permisos del dispositivo</h2>
-        <p>La app utiliza únicamente los permisos necesarios para funcionar, tales como:</p>
-        <ul>
-            <li>Acceso al almacenamiento: para guardar imágenes de rifas en la galería.</li>
-        </ul>
-        <p>No se solicitan permisos adicionales ni se accede a información innecesaria del dispositivo.</p>
-    </div>
+        <div class="section">
+            <h2>3. SIN ALMACENAMIENTO DE DATOS LOCAL</h2>
+            <div class="highlight">
+                <p><strong>Infarx NO almacena información en tu dispositivo:</strong></p>
+                <ul>
+                    <li>No utilizamos bases de datos locales (Room, SQLite, etc.)</li>
+                    <li>No guardamos archivos de preferencias compartidas</li>
+                    <li>No almacenamos datos en caché de larga duración</li>
+                    <li>No creamos archivos de configuración persistentes</li>
+                </ul>
+                <p>Los datos ingresados para sorteos (nombres, números, equipos) existen <strong>ÚNICAMENTE</strong> en la memoria temporal (RAM) durante la sesión activa de la aplicación.</p>
+            </div>
+        </div>
 
-    <div class="section">
-        <h2>5. Servicios de terceros (Google AdMob)</h2>
-        <p>La app utiliza Google AdMob para mostrar anuncios. Google AdMob puede recopilar datos no personales y utilizarlos para ofrecer anuncios relevantes, análisis de rendimiento y limitación de frecuencia.</p>
-        <p>Estos datos son procesados por Google, no por esta aplicación.</p>
-        <p><strong>Más información:</strong></p>
-        <ul>
-            <li>Políticas de Google: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
-            <li>Google AdMob y datos: <a href="https://support.google.com/admob/">https://support.google.com/admob/</a></li>
-        </ul>
-    </div>
+        <div class="section">
+            <h2>4. PROCESAMIENTO TEMPORAL DE DATOS</h2>
+            <p><strong>Cuando realizas un sorteo, la aplicación:</strong></p>
+            <ul>
+                <li>Procesa temporalmente los datos ingresados (nombres, números, etc.)</li>
+                <li>Realiza el cálculo aleatorio para el sorteo</li>
+                <li>Muestra el resultado en pantalla</li>
+                <li><strong>ELIMINA inmediatamente</strong> los datos de la memoria al salir de la pantalla</li>
+            </ul>
+            <p>Este procesamiento ocurre <strong>exclusivamente en tu dispositivo</strong> y los datos <strong>NUNCA</strong> salen del mismo.</p>
+        </div>
 
-    <div class="section">
-        <h2>6. Uso de la información</h2>
-        <p>Dado que la app no recopila datos personales, la información local guardada se utiliza únicamente para:</p>
-        <ul>
-            <li>Mantener el contenido creado por el usuario</li>
-            <li>Guardar rifas o notas</li>
-            <li>Permitir descargas generadas desde la app</li>
-        </ul>
-        <p>No se usa con fines comerciales propios ni con análisis internos.</p>
-    </div>
+        <div class="section">
+            <h2>5. SERVICIOS DE TERCEROS (GOOGLE ADMOB)</h2>
+            <p>Infarx utiliza Google AdMob para mostrar anuncios.</p>
+            
+            <p><strong>Google AdMob puede recopilar datos NO personales para:</strong></p>
+            <ul>
+                <li>Mostrar anuncios relevantes</li>
+                <li>Análisis de rendimiento de anuncios</li>
+                <li>Limitación de frecuencia de anuncios</li>
+            </ul>
+            
+            <p><strong>Datos que Google AdMob podría recopilar:</strong></p>
+            <ul>
+                <li>Identificador de publicidad (Advertising ID)</li>
+                <li>Información del dispositivo (modelo, sistema operativo)</li>
+                <li>Datos de uso de la aplicación</li>
+                <li>Información de red (tipo de conexión)</li>
+            </ul>
+            
+            <p>Estos datos son procesados por Google según sus políticas.</p>
+            
+            <p><strong>Más información:</strong></p>
+            <ul>
+                <li><a href="https://policies.google.com/privacy" target="_blank">Políticas de privacidad de Google</a></li>
+                <li><a href="https://support.google.com/admob/" target="_blank">Google AdMob</a></li>
+            </ul>
+        </div>
 
-    <div class="section">
-        <h2>7. Compartir información con terceros</h2>
-        <p>La aplicación no comparte información personal con terceros. El único tercero involucrado es Google AdMob, que administra sus propios datos según sus políticas.</p>
-    </div>
+        <div class="section">
+            <h2>6. PERMISOS DEL DISPOSITIVO</h2>
+            <p><strong>Infarx solicita permisos mínimos:</strong></p>
+            <ul>
+                <li><strong>INTERNET:</strong> Para cargar anuncios desde AdMob</li>
+                <li><strong>ACCESO A ESTADO DE RED:</strong> Para verificar conectividad</li>
+            </ul>
+            
+            <p><strong>NO solicitamos:</strong></p>
+            <ul>
+                <li>Almacenamiento (ya que no guardamos archivos)</li>
+                <li>Cámara</li>
+                <li>Contactos</li>
+                <li>Ubicación</li>
+                <li>Micrófono</li>
+                <li>Cualquier permiso innecesario</li>
+            </ul>
+        </div>
 
-    <div class="section">
-        <h2>8. Seguridad</h2>
-        <p>La información permanece en el dispositivo del usuario. Se implementan prácticas básicas de seguridad, pero la protección final depende del dispositivo del usuario.</p>
-    </div>
+        <div class="section">
+            <h2>7. SEGURIDAD</h2>
+            <div class="highlight">
+                <p><strong>Dado que Infarx no almacena datos:</strong></p>
+                <ul>
+                    <li>No hay datos que proteger a largo plazo</li>
+                    <li>Los datos temporales se eliminan automáticamente</li>
+                    <li>No hay riesgo de filtración de datos almacenados</li>
+                    <li>No mantenemos servidores que puedan ser vulnerados</li>
+                </ul>
+            </div>
+        </div>
 
-    <div class="section">
-        <h2>9. Privacidad de menores</h2>
-        <p>La aplicación está destinada a personas mayores de 16 años. No recopilamos información de menores de edad.</p>
-    </div>
+        <div class="section">
+            <h2>8. PRIVACIDAD DE MENORES</h2>
+            <p>Infarx está destinada a personas mayores de 16 años.</p>
+            <p>No recopilamos información de menores de edad.</p>
+            <p>Si eres padre/madre y descubres que tu hijo menor está usando la aplicación, contáctanos.</p>
+        </div>
 
-    <div class="section">
-        <h2>10. Cambios en esta Política de Privacidad</h2>
-        <p>Podemos actualizar esta política para reflejar mejoras o cambios en la aplicación. La versión más reciente estará disponible dentro de la app.</p>
-    </div>
+        <div class="section">
+            <h2>9. TUS DERECHOS</h2>
+            <p><strong>Como Infarx no recopila ni almacena tus datos:</strong></p>
+            <ul>
+                <li>No necesitas solicitar acceso a tus datos (no existen)</li>
+                <li>No puedes solicitar corrección (no hay nada que corregir)</li>
+                <li>No puedes solicitar eliminación (no hay nada que eliminar)</li>
+                <li>No mantenemos registros de uso personalizados</li>
+            </ul>
+            
+            <p><strong>Para limitar el seguimiento de publicidad:</strong></p>
+            <ul>
+                <li>En Android: Configuración → Google → Anuncios → Restablecer ID de publicidad / Desactivar anuncios personalizados</li>
+            </ul>
+        </div>
 
-    <div class="section">
-        <h2>11. Contacto</h2>
-        <p>Si tienes preguntas sobre esta Política de Privacidad, puedes contactarnos a través de la opción "Soporte Técnico" dentro de la aplicación.</p>
+        <div class="section">
+            <h2>10. CAMBIOS EN ESTA POLÍTICA</h2>
+            <p>Podemos actualizar esta política para reflejar cambios en la aplicación.</p>
+            <p>La versión más reciente siempre estará disponible en la aplicación.</p>
+            <p>Te recomendamos revisar periódicamente esta política.</p>
+        </div>
+
+        <div class="section">
+            <h2>11. CONTACTO</h2>
+            <p><strong>Para consultas sobre esta Política de Privacidad:</strong></p>
+            <p><strong>Email:</strong> infaraxsoporte@gmail.com</p>
+            <p><strong>Desde la aplicación:</strong> Menú → Soporte Técnico</p>
+        </div>
+
+        <div class="section">
+            <h2>DECLARACIÓN DEL USUARIO</h2>
+            <div class="highlight">
+                <p><strong>Al utilizar Infarx, confirmas que:</strong></p>
+                <ul>
+                    <li>Has leído y comprendido esta Política de Privacidad</li>
+                    <li>Aceptas que no almacenamos tus datos</li>
+                    <li>Comprendes el uso de anuncios a través de Google AdMob</li>
+                    <li>Aceptas el procesamiento temporal de datos para realizar sorteos</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="last-updated">
+            <p>📱 <strong>Versión en línea</strong> - Consulta siempre la versión más reciente disponible en la aplicación</p>
+            <p>Última actualización: 15 de diciembre de 2025</p>
+        </div>
     </div>
 </body>
 </html>
